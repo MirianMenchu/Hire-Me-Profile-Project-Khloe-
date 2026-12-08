@@ -32,7 +32,7 @@ img {
   border-style: solid;
   border-color: #F4A261;
   box-shadow: 2px 2px;
-  img-position: center 
+  object-position: center; 
 }
 body {
   background: #F5F5F5;
@@ -68,5 +68,5 @@ img {
   border-style: solid;
   border-color: #F4A261;
   box-shadow: 2px 2px;
-  img-position: center 
+  object-position: center; 
 }
