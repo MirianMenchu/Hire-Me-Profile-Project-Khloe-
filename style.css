@@ -27,3 +27,13 @@
   font-weight: bold;
   color: #835F58;
 }
+img {
+     float: left;
+     width: 190px;
+     margin: 10px;
+     border-color: white;
+  border-width: 2px;
+  border-style: solid;
+  border-radius: 10px;
+  height: 230px;
+}
