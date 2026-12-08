@@ -1,72 +1,214 @@
+/* =========================
+   GLOBAL / RESET....
+========================= */
+* {
+  box-sizing: border-box;
+}
+
 body {
-  background: #F5F5F5;
-  color:#333333;
-  font-family: Verdana;
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background-color: #a78167;
+  color: #835F58;
+  background-image: url("pink.jpeg");
+  background-size: cover;
+  background-repeat: repeat-y;
+  background-attachment: fixed;
+  font-weight: bold;
 }
 
-/* title and subtitle styles */
-h1 {
-  text-align: center;
-  color: #E63946;
-  text-shadow: #333333 2px 2px;
-  font-size: 45px;
+/* =========================
+   NAVBAR
+========================= */
+.navbar {
+  background-color: #967e73;
+  padding: 1em 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-h2 {
-  text-align: center;
-  color: #1D3557;
-  text-shadow: #333333 1px 1px;
-  font-size: 30px;
+.navbar-left img {
+  height: 35px;
 }
 
-h3 {
+.navbar-right {
+  list-style: none;
+  display: flex;
+  gap: 2em;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-right a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar-right a:hover {
+  color: #060621;
+}
+
+/* =========================
+   PAGE LAYOUT
+========================= */
+.home-card {
+  max-width: 1200px;
+  margin: 2em auto;
+  padding: 1em;
+}
+
+/* =========================
+   CARDS
+========================= */
+.resource-card {
+  background-color: #e0c1c6;
+  margin: 2em auto;
+  padding: 1.5em;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.08);
+}
+
+/* =========================
+   BIO SECTION
+========================= */
+.bio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   text-align: center;
-  color: #457B9D;
-  text-shadow: #333333 1px 1px;
-  font-size: 22px;
-  text-decoration: underline;
+  font-weight: bold;
+}
+
+.bio-pic img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  object-fit: cover;
+}
+
+.bio-text h1 {
+  margin-bottom: 0.2em;
+  font-weight: bold;
+}
+
+.bio-text h4 {
+  margin-top: 0;
+  font-weight: bold;
+  color: #835F58;
+}
+
+/* =========================
+   PROJECT LAYOUT
+========================= */
+.project {
+  display: flex;
+  gap: 1.5em;
+  align-items: flex-start;
+}
+
+.project iframe {
+  flex: 2;
+  min-width: 320px;
+  height: 450px;
+  border: none;
+  background-color: white;
+  border-radius: 8px;
+}
+
+.reflection {
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.04);
+  padding: 1em;
+  border-radius: 8px;
+}
+
+.reflection h3 {
+  margin-top: 0;
+  color: #835F58;
+  font-weight: bold;
+}
+
+.reflection p {
+  font-size: 0.95em;
+  color: #835F58;
+  font-weight: bold;
+}
+
+/* =========================
+   LINKS / ICONS
+========================= */
+.skill-images {
+  display: flex;
+  justify-content: center;
+  gap: 1.5em;
+  margin-top: 1em;
+}
+
+.picture {
+  transition: transform 0.2s ease;
+}
+
+.picture:hover {
+  transform: scale(1.05);
+}
+
+.link-pic {
+  height: 80px;
+  width: 80px;
+  border-radius: 10px;
+  border: 2px solid white;
+  object-fit: cover;
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  text-align: center;
+  font-size: 0.85em;
+  color: #835F58;
+  font-weight: bold;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  .project {
+    flex-direction: column;
+  }
+
+  .project iframe {
+    width: 100%;
+    min-width: 0;
+    height: 350px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  .navbar-right {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 }
 
 img {
-  width: 300px;
+     float: left;
+     width: 190px;
+     margin: 10px;
+     border-color: white;
+  border-width: 2px;
   border-style: solid;
-  border-color: #F4A261;
-  box-shadow: 2px 2px;
-  object-position: center; 
+  border-radius: 10px;
+  height: 230px;
 }
-body {
-  background: #F5F5F5;
-  color:#333333;
-  font-family: Verdana;
-}
-
-h1 {
-  text-align: center;
-  color: #E63946;
-  text-shadow: #333333 2px 2px;
-  font-size: 45px;
-}
-
-h2 {
-  text-align: center;
-  color: #1D3557;
-  text-shadow: #333333 1px 1px;
-  font-size: 30px;
-}
-
-h3 {
-  text-align: center;
-  color: #457B9D;
-  text-shadow: #333333 1px 1px;
-  font-size: 22px;
-  text-decoration: underline;
-}
-
-/* general image style  */
-img {
-  width: 300px;
-  border-style: solid;
-  border-color: #F4A261;
-  box-shadow: 2px 2px;
-  object-position: center; 
+body {background-color: #e0c1c6;
 }
